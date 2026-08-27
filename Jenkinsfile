@@ -16,7 +16,7 @@ pipeline {
  
         stage('Step 3 - Code Quality') {
             steps {
-                echo 'Running Code Quality Checks...'
+                echo 'Running Code Quality Checks'
             }
         }
  
